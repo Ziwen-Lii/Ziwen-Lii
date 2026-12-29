@@ -16,8 +16,9 @@
 ## 🔬 About Me
 
 - 🎓 Final-year undergraduate in **Software Engineering** at **Southwest University**.
-- 🔬 Research intern at **The Chinese University of Hong Kong, Shenzhen**.
 - 🌱 Research interests: **Agent Memory · AI Safety · Generative Vision · RAG**.
+- 📑 Two papers accepted by AAAI 2027
+- 🎩 I’m looking for MPhil or PhD opportunities starting in Fall 2027 or Spring 2028.
 
 ---
 
